@@ -1,0 +1,15 @@
+{
+  "name": "portfolio-choi-yuk-lung-alan",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Editorial gallery portfolio — zero-dependency static build",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node build.mjs --check",
+    "preview": "node serve.mjs"
+  }
+}

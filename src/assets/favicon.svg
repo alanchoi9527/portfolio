@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Choi Yuk Lung, Alan">
+  <rect width="64" height="64" fill="#f2efe9"/>
+  <rect x="4.5" y="4.5" width="55" height="55" fill="none" stroke="#14120f" stroke-width="1"/>
+  <path d="M20 46 L32 18 L44 46" fill="none" stroke="#14120f" stroke-width="3"/>
+  <path d="M25.5 37 H38.5" stroke="#14120f" stroke-width="3"/>
+  <rect x="47" y="47" width="5" height="5" fill="#c8452f"/>
+</svg>

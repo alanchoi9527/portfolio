@@ -1,0 +1,93 @@
+/* ==========================================================================
+   TOKENS — Stage 3 spec
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* Paper & ink */
+  --paper: #f2efe9;
+  --paper-2: #eae6de;
+  --paper-3: #e3ded4;
+  --ink: #14120f;
+  --ink-2: #4a443b;
+  --muted: #6b655c;
+
+  /* Accent — text-safe is --accent (5.3:1); --accent-bright is marks only */
+  --accent: #b03a26;
+  --accent-bright: #c8452f;
+
+  /* Rules */
+  --rule: #cfc7b8;
+  --rule-strong: #8c8375;
+
+  --focus: #b03a26;
+
+  /* Spacing — 8px baseline, 4px half step */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+  --s-9: 96px;
+  --s-10: 128px;
+  --s-11: 192px;
+
+  /* Layout */
+  --gutter: clamp(24px, 6vw, 96px);
+  --max-w: 1440px;
+  --measure: 68ch;
+
+  /* Type families */
+  --font-display: "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-text: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Type scale */
+  --t-display: clamp(2.375rem, 6.2vw, 6rem);
+  --t-h1: clamp(2rem, 4.4vw, 3.75rem);
+  --t-h2: clamp(1.5rem, 2.6vw, 2.25rem);
+  --t-h3: clamp(1.125rem, 1.7vw, 1.375rem);
+  --t-lede: clamp(1.125rem, 1.5vw, 1.375rem);
+  --t-body: 1.0625rem;
+  --t-small: 0.875rem;
+  --t-mono: 0.8125rem;
+  --t-label: 0.6875rem;
+
+  /* Motion */
+  --dur-1: 120ms;
+  --dur-2: 200ms;
+  --dur-3: 320ms;
+  --dur-4: 550ms;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --ease-inout: cubic-bezier(0.65, 0, 0.35, 1);
+
+  /* Layers */
+  --z-facade: 20;
+  --z-rail: 30;
+  --z-topbar: 40;
+  --z-marks: 90;
+  --z-overlay: 100;
+  --z-skip: 110;
+
+  /* Empty-slot hatch */
+  --hatch: repeating-linear-gradient(
+    45deg,
+    rgba(20, 18, 15, 0.1) 0 1px,
+    transparent 1px 6px
+  );
+
+  --edge: 16px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-1: 1ms;
+    --dur-2: 1ms;
+    --dur-3: 1ms;
+    --dur-4: 1ms;
+  }
+}

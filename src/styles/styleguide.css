@@ -1,0 +1,266 @@
+/* ==========================================================================
+   STYLE GUIDE — documentation page only
+   ========================================================================== */
+
+.sg {
+  padding-bottom: var(--s-10);
+}
+
+.sg__page-title {
+  margin-bottom: var(--s-4);
+  font-size: var(--t-h1);
+  letter-spacing: -0.015em;
+}
+
+.sg__intro {
+  max-width: 62ch;
+  font-size: var(--t-lede);
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
+.sg__note code,
+.sg__intro code {
+  padding: 1px 4px;
+  background: var(--paper-2);
+  font-size: 0.86em;
+}
+
+.sg__section {
+  padding-block: var(--s-8) var(--s-6);
+  border-top: 1px solid var(--rule);
+}
+
+.sg__head {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 8fr);
+  gap: var(--s-5) var(--s-6);
+  margin-bottom: var(--s-6);
+}
+
+.sg__title {
+  font-family: var(--font-display);
+  font-size: var(--t-h2);
+  line-height: 1;
+}
+
+.sg__note {
+  max-width: 54ch;
+  font-size: var(--t-small);
+  line-height: 1.6;
+  color: var(--ink-2);
+}
+
+.sg__grid {
+  display: grid;
+  gap: var(--s-4);
+}
+
+.sg__grid--2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.sg__grid--3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.sg__grid--4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+/* ---------- Swatches ---------- */
+
+.swatch {
+  border: 1px solid var(--rule);
+  background: var(--paper);
+}
+
+.swatch__chip {
+  height: 92px;
+  background: var(--c);
+  border-bottom: 1px solid var(--rule);
+}
+
+.swatch__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--s-3);
+}
+
+.swatch__name {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.swatch__val {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.swatch__use {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* ---------- Type specimens ---------- */
+
+.type-row {
+  display: grid;
+  grid-template-columns: 148px minmax(0, 1fr);
+  gap: var(--s-4);
+  align-items: baseline;
+  padding-block: var(--s-4);
+  border-top: 1px solid var(--rule);
+}
+
+.type-row:first-of-type {
+  border-top: 0;
+}
+
+.type-row__meta {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  line-height: 1.5;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.type-row__sample {
+  font-family: var(--font-display);
+  line-height: 1.05;
+}
+
+.type-row__sample--display {
+  font-size: var(--t-display);
+  letter-spacing: -0.02em;
+}
+
+.type-row__sample--h1 {
+  font-size: var(--t-h1);
+}
+
+.type-row__sample--h2 {
+  font-size: var(--t-h2);
+}
+
+.type-row__sample--h3 {
+  font-size: var(--t-h3);
+}
+
+.type-row__sample--lede {
+  max-width: 40ch;
+  font-family: var(--font-text);
+  font-size: var(--t-lede);
+  line-height: 1.5;
+}
+
+.type-row__sample--body {
+  max-width: 58ch;
+  font-family: var(--font-text);
+  font-size: var(--t-body);
+  line-height: 1.65;
+}
+
+.type-row__sample--small {
+  font-family: var(--font-text);
+  font-size: var(--t-small);
+  color: var(--ink-2);
+}
+
+.type-row__sample--mono {
+  font-family: var(--font-mono);
+  font-size: var(--t-mono);
+}
+
+.type-row__sample--label {
+  font-family: var(--font-mono);
+  font-size: var(--t-label);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* ---------- Spacing scale ---------- */
+
+.scale {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+
+.scale__row {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr) 56px;
+  align-items: center;
+  gap: var(--s-3);
+}
+
+.scale__bar {
+  height: 8px;
+  background: var(--ink);
+  width: var(--w);
+}
+
+.scale__key {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* ---------- Slot demo ---------- */
+
+.sg__slots {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s-4);
+}
+
+.sg__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-3);
+}
+
+@media (max-width: 1023px) {
+  .sg__head {
+    grid-template-columns: 1fr;
+  }
+
+  .sg__slots {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .sg__grid--3,
+  .sg__grid--4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 479px) {
+  .sg__grid--2,
+  .sg__grid--3,
+  .sg__grid--4,
+  .sg__slots {
+    grid-template-columns: 1fr;
+  }
+
+  .type-row {
+    grid-template-columns: 1fr;
+    gap: var(--s-2);
+  }
+
+  .scale__row {
+    grid-template-columns: 52px minmax(0, 1fr) 44px;
+  }
+}

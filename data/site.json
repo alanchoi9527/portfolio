@@ -1,0 +1,257 @@
+{
+  "url": "https://alanchoi9527.github.io/portfolio",
+  "urlPlaceholder": false,
+  "basePath": "/portfolio",
+  "identity": {
+    "name": {
+      "en": "Choi Yuk Lung, Alan"
+    },
+    "shortName": "ALAN CHOI",
+    "email": "alanchoi859019678@gmail.com"
+  },
+  "social": [],
+  "portrait": {
+    "slot": {
+      "slotId": "ABOUT_PORTRAIT_SLOT",
+      "kind": "image",
+      "ratio": "3:4",
+      "minSize": [
+        1200,
+        1600
+      ]
+    },
+    "status": "filled",
+    "src": "media/about/portrait.webp",
+    "width": 1200,
+    "height": 1600,
+    "alt": "Alan Choi, photographed against a plain wall in a black track jacket with white shoulder stripes."
+  },
+  "reserved": {
+    "slot": {
+      "slotId": "PROJECT_SLOT_04_RESERVED",
+      "kind": "image",
+      "ratio": "4:5",
+      "minSize": [
+        1200,
+        1500
+      ],
+      "occupy": {
+        "cols": 4,
+        "rows": 5
+      }
+    },
+    "status": "empty",
+    "emptyNote": "Reserved for future work."
+  },
+  "about": {
+    "statement": {
+      "en": "A Digital Media creator transitioning from linear video to real-time interactive systems."
+    },
+    "background": [
+      {
+        "en": "I am currently a Year 2 student studying Digital Media Technology at Hong Kong Institute of Information Technology (VTC). I am applying for the BSc Creative Media programme because I want to go deeper into the technology behind creative experiences."
+      },
+      {
+        "en": "In my current studies, I have learned video production, motion graphics, and 3D modelling. I scored an A- grade in Digital Video Production. These skills helped me understand how visual content is made. But my experience watching the CS BLAST Hong Kong esports show made me realize that modern media is not just about recording and editing. It is about real-time interaction, live graphics, and immersive screen design—the audience is part of the experience."
+      },
+      {
+        "en": "That is why I am interested in BSc Creative Media. The programme combines creative media with computer science, covering areas like interactive media, games, and installation. I want to learn how to build creative systems, not just produce linear videos. My technical background in digital media gives me a foundation, and I am eager to add programming and interactive skills through your programme."
+      },
+      {
+        "en": "After graduation, I hope to work in creative technology or interactive media production, possibly in esports or live entertainment. I am a hard-working student and I am excited to explore the intersection of art and technology at CityU."
+      }
+    ],
+    "skills": [
+      "Research & concept development",
+      "3D spatial design & environment building",
+      "Generative AI art & character design",
+      "Interactive media & real-time prototyping",
+      "Motion graphics & video editing"
+    ],
+    "tools": [
+      {
+        "group": "Game engine & 3D",
+        "items": [
+          "Unity",
+          "3ds Max"
+        ]
+      },
+      {
+        "group": "Creative suite",
+        "items": [
+          "Photoshop",
+          "Illustrator",
+          "After Effects",
+          "Premiere Pro",
+          "DaVinci Resolve"
+        ]
+      },
+      {
+        "group": "Design & code",
+        "items": [
+          "Figma",
+          "HTML",
+          "CSS",
+          "JavaScript"
+        ]
+      }
+    ],
+    "method": [
+      {
+        "title": {
+          "en": "[METHOD_STEP_01] Look"
+        },
+        "body": {
+          "en": "It starts with references: a photograph, a UI, a character, a constraint. I collect until the same decision keeps appearing, and treat that repetition as the brief."
+        }
+      },
+      {
+        "title": {
+          "en": "[METHOD_STEP_02] Build"
+        },
+        "body": {
+          "en": "Then the smallest version that can be judged — one room, one screen, one interaction. Small enough that changing my mind is cheap."
+        }
+      },
+      {
+        "title": {
+          "en": "[METHOD_STEP_03] Break"
+        },
+        "body": {
+          "en": "I test the worst case: the narrow window, the low light, the reader who does not read instructions. Whatever stops working is the real problem."
+        }
+      },
+      {
+        "title": {
+          "en": "[METHOD_STEP_04] Keep"
+        },
+        "body": {
+          "en": "What survives goes into the final piece. What does not becomes a note, so the next attempt does not repeat the same decision twice."
+        }
+      }
+    ],
+    "education": {
+      "institution": "Hong Kong Institute of Information Technology (HKIIT / VTC)",
+      "programme": "Higher Diploma in Digital Media Technology (IT114214)",
+      "dates": "2025–present, Year 2",
+      "results": [
+        {
+          "label": "3D Modelling",
+          "grade": "A"
+        },
+        {
+          "label": "Digital Video Production",
+          "grade": "A-"
+        }
+      ],
+      "coursework": [
+        "3D Visualization",
+        "Generative AI Media Applications",
+        "Motion Graphics",
+        "Live Broadcasting",
+        "Front-end Prototyping"
+      ]
+    },
+    "interests": [
+      "Esports & live broadcasting",
+      "Games",
+      "Generative AI"
+    ]
+  },
+  "contact": {
+    "lede": {
+      "en": "For a brief, a collaboration, or a question about the work, email is the fastest route."
+    },
+    "availability": {
+      "en": ""
+    }
+  },
+  "lab": {
+    "lede": {
+      "en": "Not a project yet — sketches and tests will appear here when there is something to show."
+    },
+    "sketches": [
+      {
+        "slot": {
+          "slotId": "LAB_SLOT_01_SKETCH",
+          "kind": "imageSet",
+          "ratio": "4:3",
+          "minSize": [
+            1600,
+            1200
+          ],
+          "count": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "status": "empty"
+      }
+    ],
+    "experiments": [
+      {
+        "slot": {
+          "slotId": "LAB_SLOT_02_EXPERIMENT",
+          "kind": "video",
+          "ratio": "16:9",
+          "minSize": [
+            1280,
+            720
+          ],
+          "count": {
+            "min": 1,
+            "max": 3
+          }
+        },
+        "status": "empty"
+      }
+    ],
+    "failures": [],
+    "notes": []
+  },
+  "copy": {
+    "homeIdentity": {
+      "en": "Digital Media Technology student in Hong Kong, building 3D rooms, AI characters and small interactive experiments."
+    },
+    "homeLabLine": {
+      "en": "Sketches, lighting tests and the dead ends that never became a project."
+    },
+    "worksLede": {
+      "en": "Three positions are filled — a room, a character, an image series — and the fourth is deliberately left open."
+    }
+  },
+  "meta": {
+    "home": {
+      "title": "Home — Choi Yuk Lung, Alan",
+      "description": "Portfolio of Choi Yuk Lung, Alan — a Digital Media Technology student in Hong Kong working with real-time 3D, AI characters and browser experiments."
+    },
+    "works": {
+      "title": "Works — Choi Yuk Lung, Alan",
+      "description": "Selected work: a Unity room lighting study, a Live2D VTuber built from AI art and an RVC voice, and a symmetry drawing tool with a Three.js gallery."
+    },
+    "about": {
+      "title": "About — Choi Yuk Lung, Alan",
+      "description": "Alan Choi — Digital Media Technology student at HKIIT / VTC, Hong Kong. 3D modelling, generative AI characters and real-time interactive work, applying for BSc Creative Media."
+    },
+    "lab": {
+      "title": "Lab — Choi Yuk Lung, Alan",
+      "description": "A working page for sketches and tests that are not ready to be projects. It stays open, and stays empty until there is something real to show."
+    },
+    "contact": {
+      "title": "Contact — Choi Yuk Lung, Alan",
+      "description": "Contact Alan Choi by email for briefs, collaborations or questions about the work. Based in Hong Kong, open to internships and freelance."
+    },
+    "notfound": {
+      "title": "Not found — Choi Yuk Lung, Alan",
+      "description": "This page is not in the catalogue. The page lists the three works and a route back to the index."
+    }
+  },
+  "cv": {
+    "slot": {
+      "slotId": "CV_DOWNLOAD_SLOT",
+      "kind": "file",
+      "hint": "PDF · A4 · ≤2 MB"
+    },
+    "status": "empty"
+  }
+}

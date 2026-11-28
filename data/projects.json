@@ -1,0 +1,976 @@
+{
+  "projects": [
+    {
+      "id": "unity-room",
+      "folio": "01",
+      "slug": "unity-room",
+      "title": {
+        "en": "Unity Room Model"
+      },
+      "role": {
+        "en": "Lighting, materials and scene assembly (room shell and some props provided by the course)"
+      },
+      "year": "2026",
+      "medium": {
+        "en": "Real-time 3D environment · Unity URP"
+      },
+      "duration": {
+        "en": "Course assignment, 2026"
+      },
+      "status": "complete",
+      "stack": [
+        "Unity",
+        "URP",
+        "3ds Max"
+      ],
+      "filters": [
+        "3d"
+      ],
+      "tools": [
+        "Unity 2022.3.62",
+        "3ds Max"
+      ],
+      "summary": {
+        "en": "A Japanese-style living room rebuilt in Unity as a lighting and material study: the shell and some props came with the course, the rest from asset libraries, and the work was in the light."
+      },
+      "thumb": {
+        "slot": {
+          "slotId": "PROJECT_SLOT_01_UNITY_ROOM",
+          "kind": "image",
+          "ratio": "1:1",
+          "minSize": [
+            640,
+            640
+          ]
+        },
+        "status": "filled",
+        "src": "media/unity/thumb-room.webp",
+        "alt": "The living room seen from the dining table: three paper lanterns, a sofa, a low table and a city window.",
+        "width": 640,
+        "height": 640
+      },
+      "featured": {
+        "slot": {
+          "slotId": "FEATURED_SLOT_01_UNITY_ROOM",
+          "kind": "image",
+          "ratio": "3:2",
+          "minSize": [
+            2400,
+            1600
+          ],
+          "occupy": {
+            "cols": 3,
+            "rows": 4
+          }
+        },
+        "status": "filled",
+        "src": "media/unity/featured-room.webp",
+        "alt": "Warm-lit Japanese living room at dusk: paper lanterns, wooden beams, a sofa and a window on a city skyline.",
+        "width": 1600,
+        "height": 1067
+      },
+      "sections": [
+        {
+          "key": "concept",
+          "label": {
+            "en": "CONCEPT"
+          },
+          "body": {
+            "en": "The brief was a Japanese-style interior, and the real subject was light. A room is a harder test than a render: the same lamp has to work from nine angles, and every surface has to read under both the warm lanterns and the cool dusk window.\n\nSo the room is built as a set of decisions about light and surface — the grain of the wood, the paper of the shoji, the matte fabric of the sofa — rather than as a collection of objects. The reference photograph set the mood: three paper lanterns over a low table, a sofa against the window, and a city going blue outside. Matching that mood, not the exact furniture, was the point."
+          },
+          "media": []
+        },
+        {
+          "key": "research",
+          "label": {
+            "en": "RESEARCH"
+          },
+          "body": {
+            "en": "The reference was a photograph found online of a Japanese living room at dusk. I looked at how the light behaved in it: the lanterns are the only warm source, the window is cool and flat, and the paper shades glow without blowing out.\n\nI also collected material references — wood grain direction, woven fabric, and the way shoji paper diffuses a light behind it — and looked at how URP handles point-light falloff and shadow softness at this scale."
+          },
+          "media": []
+        },
+        {
+          "key": "process",
+          "label": {
+            "en": "PROCESS"
+          },
+          "body": {
+            "en": "- Shell and props — the room shell and some furniture came from the course; other models and materials were downloaded and adapted.\n- Export — the scene was assembled in 3ds Max and exported into Unity 2022.3.62 at a consistent scale, so camera height and furniture proportions stayed believable.\n- Lighting — point lights for the lanterns plus a low directional light for dusk, then a pass on colour temperature and falloff for every surface.\n- Iteration — each camera angle was rendered, compared with the reference, and the lights were adjusted until the warm/cool balance held."
+          },
+          "media": [
+            {
+              "slot": {
+                "slotId": "PROCESS_SLOT_UNITY",
+                "kind": "imageSet",
+                "ratio": "3:2",
+                "minSize": [
+                  1400,
+                  933
+                ],
+                "count": {
+                  "min": 3,
+                  "max": 6
+                },
+                "hint": "Reference, build and render views"
+              },
+              "status": "filled",
+              "items": [
+                {
+                  "src": "media/unity/reference.webp",
+                  "alt": "Reference image: a photoreal Japanese living room in warm evening light.",
+                  "width": 1400,
+                  "height": 933,
+                  "caption": {
+                    "en": "Reference — the photograph found online that set the mood"
+                  }
+                },
+                {
+                  "src": "media/unity/view-04.webp",
+                  "alt": "The same room rebuilt in Unity, seen from the doorway with the dining table in the foreground.",
+                  "width": 1400,
+                  "height": 933,
+                  "caption": {
+                    "en": "Built — doorway view, dining table"
+                  }
+                },
+                {
+                  "src": "media/unity/view-06.webp",
+                  "alt": "Unity view of the shelving wall, the wall art and one paper lantern.",
+                  "width": 1400,
+                  "height": 933,
+                  "caption": {
+                    "en": "Built — shelving wall and lantern light"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "build",
+          "label": {
+            "en": "BUILD"
+          },
+          "body": {
+            "en": "The scene runs in Unity 2022.3.62 with URP. Lighting is a small set of point lights for the lanterns plus one low directional light for the dusk sky; the work was in falloff, colour temperature and shadow softness rather than in the number of lights.\n\nMaterials are kept simple: wood and fabric read through roughness and normal detail, and the shoji paper is lit from behind so the window light passes through it instead of sitting flat on the surface."
+          },
+          "media": [
+            {
+              "slot": {
+                "slotId": "TECH_SCHEMATIC_SLOT_UNITY",
+                "kind": "image",
+                "ratio": "16:9",
+                "minSize": [
+                  1600,
+                  900
+                ],
+                "hint": "Unity editor — scene, URP and lighting"
+              },
+              "status": "filled",
+              "src": "media/unity/editor-urp.webp",
+              "alt": "Unity editor with the room scene open: hierarchy with camera and point lights, scene view, URP project assets.",
+              "width": 1600,
+              "height": 900,
+              "caption": {
+                "en": "Unity 2022.3.62 · URP · scene and lighting"
+              }
+            }
+          ]
+        },
+        {
+          "key": "challenges",
+          "label": {
+            "en": "CHALLENGES"
+          },
+          "challenges": [
+            {
+              "problem": {
+                "en": "The lighting would not hold across angles: a setting that worked from the sofa blew out the lantern shades from the doorway."
+              },
+              "approach": {
+                "en": "Tuned per light rather than per scene — lower intensity with wider falloff, a cooler fill from the window, and shadow softness raised until the ceiling beams stopped reading as hard stripes. Then checked all nine angles and settled on a compromise that reads at every one."
+              }
+            }
+          ]
+        },
+        {
+          "key": "outcome",
+          "label": {
+            "en": "OUTCOME"
+          },
+          "body": {
+            "en": "What exists is a walk-through living room and a set of renders from nine angles, plus a ten-second camera move. The deliverable is the scene and the images of it, not a game: there is no interaction and no build.\n\nIt works as a lighting study — the warm lantern light and the cool window sit in the same frame without either one winning, and the room still reads when the camera turns away from the main view."
+          },
+          "media": [
+            {
+              "slot": {
+                "slotId": "MEDIA_GALLERY_SLOT_UNITY",
+                "kind": "imageSet",
+                "ratio": "3:2",
+                "minSize": [
+                  1400,
+                  933
+                ],
+                "count": {
+                  "min": 3,
+                  "max": 8
+                },
+                "hint": "Renders from the walkthrough"
+              },
+              "status": "filled",
+              "items": [
+                {
+                  "src": "media/unity/view-02.webp",
+                  "alt": "Reverse view of the room: sofa against the window, blinds on the right wall.",
+                  "width": 1400,
+                  "height": 933,
+                  "caption": {
+                    "en": "Reverse view — sofa and blinds"
+                  }
+                },
+                {
+                  "src": "media/unity/view-05.webp",
+                  "alt": "From the sofa, looking out through the shoji screen at the city at dusk.",
+                  "width": 1400,
+                  "height": 933,
+                  "caption": {
+                    "en": "From the sofa — shoji and skyline"
+                  }
+                },
+                {
+                  "src": "media/unity/view-07.webp",
+                  "alt": "Close view of the shoji screen with the city and balcony rail behind it.",
+                  "width": 1400,
+                  "height": 933,
+                  "caption": {
+                    "en": "Shoji — paper, frame and city light"
+                  }
+                },
+                {
+                  "src": "media/unity/view-08.webp",
+                  "alt": "Looking down at the dining table: fruit bowl, plant and wooden chairs.",
+                  "width": 1400,
+                  "height": 933,
+                  "caption": {
+                    "en": "Dining table — top view"
+                  }
+                },
+                {
+                  "src": "media/unity/view-09.webp",
+                  "alt": "Wide view of the whole room with three lanterns and the shelving wall.",
+                  "width": 1400,
+                  "height": 933,
+                  "caption": {
+                    "en": "Wide view — the whole room"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "reflection",
+          "label": {
+            "en": "REFLECTION"
+          },
+          "media": [
+            {
+              "slot": {
+                "slotId": "REFLECTION_SLOT_UNITY",
+                "kind": "text",
+                "hint": "200–400 words"
+              },
+              "status": "filled",
+              "body": {
+                "en": "The lesson was that lighting is the material. In a still image one flattering angle is enough; in a room, the same light has to survive every angle, and the compromise between them is what makes it look real.\n\nI also learned how much of a Japanese interior is really a lighting decision: warm paper, a cool window, and a lot of dark wood between them. The objects matter less than the exposure they are seen at.\n\nNext time I would bake the lighting properly and compare against a measured exposure instead of tuning by eye, and I would decide the final camera set before the first lighting pass, so the compromise is designed rather than discovered."
+              }
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "slot": {
+            "slotId": "WALKTHROUGH_SLOT_UNITY",
+            "kind": "video",
+            "ratio": "16:9",
+            "minSize": [
+              1600,
+              900
+            ],
+            "hint": "10 s, silent camera move"
+          },
+          "status": "filled",
+          "src": "media/unity/walkthrough.mp4",
+          "poster": "media/unity/walkthrough-poster.webp",
+          "caption": {
+            "en": "Walkthrough — 10 s, silent"
+          },
+          "label": {
+            "en": "Play walkthrough"
+          },
+          "duration": 10
+        }
+      ],
+      "next": "ai-vtuber"
+    },
+    {
+      "id": "ai-vtuber",
+      "folio": "02",
+      "slug": "ai-vtuber",
+      "title": {
+        "en": "AI Original VTuber"
+      },
+      "role": {
+        "en": "Character concept, AI illustration, manual cut-out and Live2D rigging"
+      },
+      "year": "2026",
+      "medium": {
+        "en": "Real-time Live2D avatar · recorded performance"
+      },
+      "duration": {
+        "en": "4 weeks, 2026"
+      },
+      "status": "complete",
+      "stack": [
+        "Nano Banana",
+        "Photoshop",
+        "Live2D",
+        "RVC"
+      ],
+      "filters": [
+        "vtuber"
+      ],
+      "tools": [
+        "Nano Banana",
+        "Photoshop",
+        "Live2D Cubism",
+        "RVC",
+        "VTube Studio",
+        "OBS"
+      ],
+      "summary": {
+        "en": "Qinglong — a blue-and-white porcelain dragon girl, drawn with AI, rigged in Live2D, and voiced live through RVC."
+      },
+      "thumb": {
+        "slot": {
+          "slotId": "PROJECT_SLOT_02_VTUBER",
+          "kind": "image",
+          "ratio": "1:1",
+          "minSize": [
+            640,
+            640
+          ]
+        },
+        "status": "filled",
+        "src": "media/vtuber/thumb-hero.webp",
+        "alt": "AI-generated VTuber character in a blue-and-white porcelain qipao, standing with a water dragon behind her.",
+        "width": 640,
+        "height": 640
+      },
+      "featured": {
+        "slot": {
+          "slotId": "FEATURED_SLOT_02_VTUBER",
+          "kind": "image",
+          "ratio": "16:9",
+          "minSize": [
+            1600,
+            900
+          ],
+          "occupy": {
+            "cols": 3,
+            "rows": 4
+          },
+          "hint": "Schedule graphic · 7-day layout"
+        },
+        "status": "filled",
+        "src": "media/vtuber/featured-schedule.webp",
+        "alt": "Weekly stream schedule graphic for the VTuber character, seven day cards over a dark blue porcelain pattern.",
+        "width": 1600,
+        "height": 900,
+        "focus": "left"
+      },
+      "sections": [
+        {
+          "key": "concept",
+          "label": {
+            "en": "CONCEPT"
+          },
+          "body": {
+            "en": "Qinglong was born in a porcelain mine that had been worked for a thousand years. River water, kiln fire and the obsession of the craftsmen who tended the kiln gathered into a small dragon: blue-and-white horns cracked like glaze, skin as warm and smooth as white porcelain.\n\nShe now lives in an old workshop by the river in the old town. By day she takes apart clocks and gear parts salvaged from the scrapyard; by night she drifted into streaming and became a VTuber.\n\nThe design problem was to make her read as porcelain rather than as a costume. Blue-and-white glaze is a surface pattern, so it had to sit in the silhouette and in the props — the cracked horns, the gear at the waist, the lotus and wave motifs — instead of a flat print on cloth. The gears are the counterweight: metal, weight and mechanical noise against the quiet glaze."
+          },
+          "media": []
+        },
+        {
+          "key": "research",
+          "label": {
+            "en": "RESEARCH"
+          },
+          "body": {
+            "en": "Two references set the bar. The first was Zhuang Fangyi in Arknights: Endfield — a character whose outfit, palette and gear language stay legible when the screen is small. The second was Live2D's official sample model, which I used as the rig instead of building one from scratch.\n\nThe constraint that mattered: a VTuber is watched at 480p, in a small window, often while something else is on screen. Detail that only reads in a full-size illustration is wasted, so the silhouette, the colour blocking and one strong accessory have to do the work."
+          },
+          "media": []
+        },
+        {
+          "key": "process",
+          "label": {
+            "en": "PROCESS"
+          },
+          "body": {
+            "en": "Four weeks, four steps, and the middle step was deliberately manual.\n\n- AI generation — the character sheet and the expression set were generated first in Nano Banana, as flat illustrations.\n- Manual cut-out — every part was separated by hand in Photoshop: hair, horns, sleeves, skirt panels, the gear at the waist, the lotus ornaments.\n- Live2D rigging — the separated layers were bound to Live2D's template rig, so the standard parameter set and the physics could be reused rather than rebuilt from scratch.\n- Voice and capture — RVC for the voice, OBS for the stream layout.\n\nThe slow part is the cut-out. An AI illustration arrives finished-looking but flat: it is not a rig-ready file, and every overlap — where the sleeve passes the skirt, where the hair passes the horn — has to be invented by hand before the mesh can move."
+          },
+          "media": [
+            {
+              "slot": {
+                "slotId": "PROCESS_SLOT_VTUBER",
+                "kind": "imageSet",
+                "ratio": "9:16",
+                "minSize": [
+                  810,
+                  1440
+                ],
+                "count": {
+                  "min": 3,
+                  "max": 8
+                },
+                "hint": "Turnaround sheets"
+              },
+              "status": "filled",
+              "items": [
+                {
+                  "src": "media/vtuber/sheet-front.webp",
+                  "alt": "Front view of the character: white hair, blue horns, porcelain-pattern qipao with a gear belt.",
+                  "width": 810,
+                  "height": 1440,
+                  "caption": {
+                    "en": "Front"
+                  }
+                },
+                {
+                  "src": "media/vtuber/sheet-side.webp",
+                  "alt": "Side view of the character, showing the ponytail, shoulder plate and gear detail on the sleeve.",
+                  "width": 810,
+                  "height": 1440,
+                  "caption": {
+                    "en": "Side"
+                  }
+                },
+                {
+                  "src": "media/vtuber/sheet-back.webp",
+                  "alt": "Back view of the character, showing the full length of the ponytail and the back of the qipao.",
+                  "width": 810,
+                  "height": 1440,
+                  "caption": {
+                    "en": "Back"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "build",
+          "label": {
+            "en": "BUILD"
+          },
+          "body": {
+            "en": "Artwork — the character was generated in Nano Banana, then every part was cut out and cleaned by hand in Photoshop before any rigging started.\n\nRig — built on Live2D's official sample model as the template: the parameter set and the physics come from it, so the work went into the artwork and the cut-out rather than into rebuilding a rig.\n\nVoice — my own voice through RVC, a real-time voice changer. The model changes timbre, not performance.\n\nRuntime — tracked in VTube Studio and captured in OBS, with the schedule layout drawn to match the character's palette."
+          },
+          "media": [
+            {
+              "slot": {
+                "slotId": "PIPELINE_SLOT_VTUBER",
+                "kind": "image",
+                "ratio": "16:9",
+                "minSize": [
+                  1600,
+                  900
+                ],
+                "hint": "Runtime — VTube Studio"
+              },
+              "status": "filled",
+              "src": "media/vtuber/runtime-vtubestudio.webp",
+              "alt": "VTube Studio with the character loaded: tracking controls on the left, the avatar standing on the right.",
+              "width": 1600,
+              "height": 900,
+              "caption": {
+                "en": "Runtime — VTube Studio, live tracking"
+              }
+            }
+          ]
+        },
+        {
+          "key": "challenges",
+          "label": {
+            "en": "CHALLENGES"
+          },
+          "challenges": [
+            {
+              "problem": {
+                "en": "Expressions were the weak point. The generated expression sheet looks right as stills, but once the mesh moves the in-betweens read as stiff — brows and eye shapes snap between key poses instead of easing."
+              },
+              "approach": {
+                "en": "Rather than add parameters I could not tune, I limited how far the face is pushed while live: small, frequent changes instead of big reaction faces. The rig stays honest about what it can do, and the stream keeps a calmer register that suits the character."
+              }
+            }
+          ]
+        },
+        {
+          "key": "outcome",
+          "label": {
+            "en": "OUTCOME"
+          },
+          "body": {
+            "en": "The character exists as a working Live2D model with an RVC voice and a schedule layout for a seven-day week.\n\nShe streams as Qinglong on YouTube — a watch-party layout, with the avatar docked in the corner while a video plays. That is the moment the model stops being a picture and has to hold up at small size, for a long time.\n\nThe same sheet has been carried into a small merch set — acrylic stands and a keychain. If the design survives being shrunk to a keychain, the silhouette was doing its job."
+          },
+          "media": [
+            {
+              "slot": {
+                "slotId": "STREAM_SLOT_VTUBER",
+                "kind": "image",
+                "ratio": "16:9",
+                "minSize": [
+                  1600,
+                  900
+                ],
+                "hint": "Channel evidence — banner, avatar and handle"
+              },
+              "status": "filled",
+              "src": "media/vtuber/channel-youtube.webp",
+              "alt": "The YouTube channel page for 青瓏ovo: the banner shows blue-and-white vases on a lit river at night, next to the character's avatar and handle.",
+              "width": 1600,
+              "height": 900,
+              "caption": {
+                "en": "YouTube channel — 青瓏ovo (@qinglong-ovo)"
+              }
+            },
+            {
+              "slot": {
+                "slotId": "MEDIA_GALLERY_SLOT_VTUBER",
+                "kind": "imageSet",
+                "ratio": "1:1",
+                "minSize": [
+                  1000,
+                  1000
+                ],
+                "count": {
+                  "min": 3,
+                  "max": 6
+                },
+                "hint": "Merch and print tests"
+              },
+              "status": "filled",
+              "items": [
+                {
+                  "src": "media/vtuber/merch-stand-front.webp",
+                  "alt": "Acrylic stand of the character holding a gear, photographed upright against a pale background.",
+                  "width": 1000,
+                  "height": 1000,
+                  "caption": {
+                    "en": "Acrylic stand — front"
+                  }
+                },
+                {
+                  "src": "media/vtuber/merch-keychain.webp",
+                  "alt": "Chibi keychain of the character with a water dragon tail, on a gold ring.",
+                  "width": 1000,
+                  "height": 1000,
+                  "caption": {
+                    "en": "Keychain"
+                  }
+                },
+                {
+                  "src": "media/vtuber/merch-stand-side.webp",
+                  "alt": "Acrylic stand seen from the side, showing the profile and the gear accessory.",
+                  "width": 1000,
+                  "height": 1000,
+                  "caption": {
+                    "en": "Acrylic stand — side"
+                  }
+                },
+                {
+                  "src": "media/vtuber/merch-stand-umbrella.webp",
+                  "alt": "Acrylic stand of the character in a long porcelain qipao, holding a blue-and-white paper umbrella.",
+                  "width": 1000,
+                  "height": 1000,
+                  "caption": {
+                    "en": "Acrylic stand — umbrella"
+                  }
+                },
+                {
+                  "src": "media/vtuber/merch-stand-cup.webp",
+                  "alt": "Acrylic stand of the character holding a blue-and-white tea cup.",
+                  "width": 1000,
+                  "height": 1000,
+                  "caption": {
+                    "en": "Acrylic stand — tea cup"
+                  }
+                }
+              ],
+              "note": {
+                "en": "The same character sheet, carried into a stand and a charm."
+              }
+            }
+          ]
+        },
+        {
+          "key": "reflection",
+          "label": {
+            "en": "REFLECTION"
+          },
+          "media": [
+            {
+              "slot": {
+                "slotId": "REFLECTION_SLOT_VTUBER",
+                "kind": "text",
+                "hint": "200–400 words"
+              },
+              "status": "empty"
+            }
+          ],
+          "hidden": true
+        }
+      ],
+      "files": [
+        {
+          "slot": {
+            "slotId": "VIDEO_SLOT_VTUBER_DEMO",
+            "kind": "video",
+            "ratio": "16:9",
+            "minSize": [
+              1600,
+              900
+            ],
+            "hint": "MP4 · ≤60 s · ≤20 MB · poster"
+          },
+          "status": "filled",
+          "src": "media/vtuber/rig-test.mp4",
+          "poster": "media/vtuber/rig-test-poster.webp",
+          "width": 1600,
+          "height": 1095,
+          "duration": 9,
+          "caption": {
+            "en": "Rig test"
+          },
+          "label": {
+            "en": "Play rig test"
+          }
+        },
+        {
+          "slot": {
+            "slotId": "CHANNEL_LINK_VTUBER",
+            "kind": "file"
+          },
+          "status": "filled",
+          "src": "https://www.youtube.com/@qinglong-ovo",
+          "label": {
+            "en": "Channel"
+          },
+          "meta": {
+            "en": "youtube.com/@qinglong-ovo"
+          }
+        }
+      ],
+      "next": "ai-art"
+    },
+    {
+      "id": "ai-art",
+      "folio": "03",
+      "slug": "ai-art",
+      "title": {
+        "en": "Symmetry Art"
+      },
+      "role": {
+        "en": "Concept, drawing tool and gallery build (solo)"
+      },
+      "year": "2026",
+      "medium": {
+        "en": "Two browser pieces · Canvas tool and 3D gallery"
+      },
+      "duration": {
+        "en": "2026"
+      },
+      "status": "complete",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Canvas 2D",
+        "Three.js"
+      ],
+      "filters": [
+        "aiart"
+      ],
+      "tools": [
+        "HTML · CSS · JavaScript",
+        "Canvas 2D",
+        "Three.js"
+      ],
+      "summary": {
+        "en": "A drawing tool that mirrors one stroke into six symmetry systems, and a gallery that hangs the results in a curved room."
+      },
+      "thumb": {
+        "slot": {
+          "slotId": "PROJECT_SLOT_03_AI_ART",
+          "kind": "image",
+          "ratio": "1:1",
+          "minSize": [
+            640,
+            640
+          ]
+        },
+        "status": "filled",
+        "src": "media/aiart/thumb-sakura.webp",
+        "width": 640,
+        "height": 640,
+        "alt": "A radial sakura-coloured pattern of glowing ribbons on black.",
+        "focus": "center"
+      },
+      "featured": {
+        "slot": {
+          "slotId": "FEATURED_SLOT_03_AI_ART",
+          "kind": "image",
+          "ratio": "3:2",
+          "minSize": [
+            2400,
+            1600
+          ],
+          "occupy": {
+            "cols": 3,
+            "rows": 4
+          }
+        },
+        "status": "filled",
+        "src": "media/aiart/featured-gallery.webp",
+        "width": 1600,
+        "height": 1067,
+        "alt": "The 3D gallery: three framed glowing patterns on a dark curved wall.",
+        "focus": "center"
+      },
+      "sections": [
+        {
+          "key": "concept",
+          "label": {
+            "en": "CONCEPT"
+          },
+          "body": {
+            "en": "The work is two pages that only make sense together: a tool that draws with symmetry, and a gallery that exhibits what the tool produces.\n\nThe tool takes a single gesture and repeats it — radially, in quadrants, on a grid, as a mandala, a spiral or a snowflake. The gesture is thin and glowing; the repetition is what makes it an image. The gallery then hangs twelve of those images on a curved wall in a dark room, so the work is met at exhibition scale rather than as thumbnails.\n\nThe question behind it: a pattern is not a picture until it is placed somewhere. The tool answers how the pattern is made; the gallery answers where it lives."
+          },
+          "media": []
+        },
+        {
+          "key": "research",
+          "label": {
+            "en": "RESEARCH"
+          },
+          "body": {
+            "en": "Two references shaped the interface. Kaleidoscope and mandala generators, where the appeal is the moment a stroke becomes structure; and exhibition interfaces, where a work is lit and framed rather than scrolled past.\n\nThe constraint was legibility at small size. A pattern with too many zones turns to noise in a browser window, so the tool keeps the zone count and stroke width adjustable and defaults to six zones."
+          },
+          "media": []
+        },
+        {
+          "key": "process",
+          "label": {
+            "en": "PROCESS"
+          },
+          "body": {
+            "en": "- Modes first — six symmetry systems, each a different transform of the same stroke buffer, so the drawing code is shared and the difference is geometry.\n- Controls second — zone count, stroke width, five palettes and a custom picker, with the canvas redrawing from history rather than from scratch.\n- Gallery last — the twelve saved pieces are hung on a curved wall in a dark room, with auto-rotate and a focus view for any single work."
+          },
+          "media": [
+            {
+              "slot": {
+                "slotId": "PROCESS_SLOT_AIART",
+                "kind": "imageSet",
+                "ratio": "4:3",
+                "minSize": [
+                  1600,
+                  1200
+                ],
+                "count": {
+                  "min": 3,
+                  "max": 8
+                }
+              },
+              "status": "filled",
+              "note": {
+                "en": "The tool, the canvas, the room."
+              },
+              "items": [
+                {
+                  "src": "media/aiart/process-tool.webp",
+                  "width": 1400,
+                  "height": 1050,
+                  "alt": "The drawing tool before anything is drawn, with the six mode buttons and the dark canvas.",
+                  "caption": {
+                    "en": "Tool — six modes, one empty canvas"
+                  }
+                },
+                {
+                  "src": "media/aiart/process-drawing.webp",
+                  "width": 1400,
+                  "height": 1050,
+                  "alt": "The drawing tool with a white radial pattern filling the canvas.",
+                  "caption": {
+                    "en": "Drawing — one stroke repeated radially"
+                  }
+                },
+                {
+                  "src": "media/aiart/process-gallery.webp",
+                  "width": 1400,
+                  "height": 1050,
+                  "alt": "The gallery page with framed artworks on a curved wall.",
+                  "caption": {
+                    "en": "Gallery — the same work, hung"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "build",
+          "label": {
+            "en": "BUILD"
+          },
+          "body": {
+            "en": "Both pages are plain HTML, CSS and JavaScript, with Three.js for the gallery; there is no framework and no build step.\n\nThe tool keeps each stroke as data and redraws the canvas from that history, so changing mode, zones or palette re-renders the same gesture instead of losing it. Symmetry is applied as a transform of the stroke points, which keeps the six modes to one drawing routine.\n\nThe gallery is a separate page built with Three.js: a dark room, twelve framed pieces and a camera that can be dragged, zoomed and focused on one work. The two pages share the artwork data, so a piece saved in the tool appears in the room."
+          },
+          "media": [
+            {
+              "slot": {
+                "slotId": "PIPELINE_SLOT_AIART",
+                "kind": "image",
+                "ratio": "16:9",
+                "minSize": [
+                  1600,
+                  900
+                ]
+              },
+              "status": "filled",
+              "src": "media/aiart/tool-interface.webp",
+              "width": 1600,
+              "height": 900,
+              "alt": "The full tool interface: mode buttons, zone and stroke sliders, five palettes.",
+              "caption": {
+                "en": "The tool — modes, zones, stroke, palettes"
+              }
+            }
+          ]
+        },
+        {
+          "key": "challenges",
+          "label": {
+            "en": "CHALLENGES"
+          },
+          "challenges": [
+            {
+              "problem": {
+                "en": "The first version redrew from the strokes each time a slider moved, and the canvas flickered while dragging."
+              },
+              "approach": {
+                "en": "Redraws were moved to the pointer-up and slider-release events, and the canvas is cleared to the palette background in one pass instead of layering translucent clears."
+              }
+            },
+            {
+              "problem": {
+                "en": "A twelve-piece gallery is heavy: every frame needs its own texture, and the room runs in a browser tab."
+              },
+              "approach": {
+                "en": "Each piece is a small square image rather than a live canvas, and the room only renders the wall it is facing. Auto-rotate stops when the tab is hidden."
+              }
+            }
+          ]
+        },
+        {
+          "key": "outcome",
+          "label": {
+            "en": "OUTCOME"
+          },
+          "body": {
+            "en": "What exists is two working pages: a tool that can draw in six symmetry systems with five palettes, and a gallery that presents twelve pieces in a lit room.\n\nAll twelve pieces in the room were made with the tool. The tool is the part that can be used by someone else — the modes are legible enough that a first-time visitor can make a pattern without instructions, which was the test."
+          },
+          "media": [
+            {
+              "slot": {
+                "slotId": "MEDIA_GALLERY_SLOT_AIART",
+                "kind": "imageSet",
+                "ratio": "1:1",
+                "minSize": [
+                  1600,
+                  1600
+                ],
+                "count": {
+                  "min": 4,
+                  "max": 12
+                }
+              },
+              "status": "filled",
+              "note": {
+                "en": "Four of the twelve pieces, as they appear in the room."
+              },
+              "items": [
+                {
+                  "src": "media/aiart/art-sakura.webp",
+                  "width": 1200,
+                  "height": 1200,
+                  "alt": "Radial sakura pattern: pale pink ribbons forming a layered mandala.",
+                  "caption": {
+                    "en": "Layered Sakura — mandala"
+                  }
+                },
+                {
+                  "src": "media/aiart/art-sunset.webp",
+                  "width": 1200,
+                  "height": 1200,
+                  "alt": "Radial orange pattern with a dark centre.",
+                  "caption": {
+                    "en": "Sunset Corridor — radial, 8 zones"
+                  }
+                },
+                {
+                  "src": "media/aiart/art-grid.webp",
+                  "width": 1200,
+                  "height": 1200,
+                  "alt": "Grid of repeating pale curls across a dark field.",
+                  "caption": {
+                    "en": "Grid — the same ribbon on a lattice"
+                  }
+                },
+                {
+                  "src": "media/aiart/art-focus.webp",
+                  "width": 1200,
+                  "height": 1200,
+                  "alt": "One framed piece lit in the gallery's focus view.",
+                  "caption": {
+                    "en": "Focus view — one piece, lit"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "reflection",
+          "label": {
+            "en": "REFLECTION"
+          },
+          "media": [
+            {
+              "slot": {
+                "slotId": "REFLECTION_SLOT_AIART",
+                "kind": "text",
+                "hint": "200–400 words"
+              },
+              "status": "filled",
+              "body": {
+                "en": "The useful discovery was that the tool and the gallery are the same problem at different scales. In the tool, a stroke has to survive being repeated; in the room, a piece has to survive being framed, lit and seen from an angle. Both are about losing detail without losing the shape.\n\nIf I rebuilt it, I would separate the artwork data from both pages from the start. It works now, but the gallery still knows things about the tool that it should not need to."
+              }
+            }
+          ]
+        }
+      ],
+      "files": []
+    }
+  ]
+}
